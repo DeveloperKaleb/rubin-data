@@ -1,0 +1,10 @@
+{
+"from": "2026-11-30",
+"to": "2026-12-07",
+"entries": [
+  {"designation":"2022 TW58","what":"new in digest","passes":true,"flags":["disputed"]},
+  {"designation":"2017 HT119","what":"new in digest","passes":true,"flags":["disputed"]},
+  {"designation":"2022 QF261","what":"H changed","from":5.5,"to":5.82,"hSource":"Rubin: r with a typical TNO colour"},
+  {"designation":"2010 PU75","what":"left digest"}
+]
+}
